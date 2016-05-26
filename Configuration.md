@@ -13,7 +13,10 @@ When installing the Service, you should use the following settings:
 
 Name | Type | Required | Description
 ---- | ---- | :------: | -----------
-Value1 | String | ✔ | Description Value1.
-Value2 | Password | ✘ | Description Value2.
+Username | String | ✔ | Username for your database.
+Password| Password | ✔ | Password for your database.
+Database Name| String | ✔ | Name of your database.
+Port | Numeric | ✔ | Port of your database.
+Host | String | ✔ | Host of your database.
+Database Type| String | ✔ | Type of database (supported: postgresql, mysql and sqlserver)
 
-**wiki under construction**
