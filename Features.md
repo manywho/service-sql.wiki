@@ -4,18 +4,5 @@
 
 Name | Description
 ---- | -----------
-**Identity** | Details on the support
-**Views** | Details on the support
-**Sharing** | Details on the support
-**Notifications** | Details on the support
-**Voting** | Details on the support
-**Social** | Details on the support
-**Logic** | Details on the support
-**Listening** | Details on the support
-**Database** | Details on the support
-**Smart Save** | Details on the support
-**Auto Binding** | Details on the support
-**Files** | Details on the support
-
-
-**wiki under construction**
+**Database** | Read and write to database.
+**Auto Binding** | Each table will have a Type and each type will be a binding with the table in database.
