@@ -2,10 +2,7 @@
 
 #### Types
 
-The following Types are available for this Service. The Database column indicates if the Type can be Saved, Loaded, or Deleted using the Service. The Listening column indicates if Objects of this Type can be listened to.
+We can not provide a description of the types because it will depends of your database metadata.
+When is installed this service generates a Type for each table in your database, these types can be saved, loaded or deleted. 
 
-Name | Description | Database | Listening
----- | ----------- | :------: | :-------:
-**Name of Type** | Type Description | ✘ |  ✔
 
-**wiki under construction**
