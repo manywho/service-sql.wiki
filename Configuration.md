@@ -19,5 +19,5 @@ Host | String | ✔ | Host of your database.
 Port | Numeric | ✔ | Port of your database.
 Database Type| String | ✔ | Type of database (supported: postgresql, mysql and sqlserver)
 Database Name| String | ✔ | Name of your database.
-Database schema | String | X | Database schema.
+Database schema | String | ✘ | Database schema.
 
