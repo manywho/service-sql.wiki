@@ -3,4 +3,4 @@
 ## Sql Service 
 
 This service allows you to read and write from a database.
-Supported databases MySQL 5.1, PostgreSQL 8.4. and Sql Server 2008
+Supported databases MySQL 5.1+, PostgreSQL 8.4+. and Sql Server 2008+
