@@ -9,7 +9,7 @@ Each table will became a type and each supported row a field in the type.
 
 ##### Currently supported types
 
-###### Supported by JDBC
+###### Supported for all databases (supported by JDBC)
 
 - TINYINT
 - SMALLINT
@@ -32,13 +32,11 @@ Each table will became a type and each supported row a field in the type.
 - NVARCHAR
 - LONGNVARCHAR
 
-###### Specific of each database
-
-**SQL Server**
+###### Specific for SQL Server
 
 - DATETIMEOFFSET
 
-**PostgreSql**
+###### Specific for PostgreSql
 
 - UUID
 - TIMESTAMP
