@@ -34,11 +34,11 @@ Each table will became a type and each supported row a field in the type.
 
 ###### Specific of each database
 
-####### SQL Server
+** SQL Server **
 
 - DATETIMEOFFSET
 
-####### PostgreSql
+** PostgreSql **
 
 - UUID
 - TIMESTAMP
