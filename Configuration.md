@@ -22,4 +22,4 @@ Port | Numeric | ✔ | Port of your database.
 Database Type| String | ✔ | Type of database (supported: postgresql, mysql and sqlserver)
 Database Name| String | ✔ | Name of your database.
 Database schema | String | ✔ | Database schema.
-
+Use SSL | Boolean | ✔ | Select true when your connections is using SSL, false in other case.
