@@ -9,3 +9,4 @@ Name | Description
 
 
 There is a limit of 1000 returned rows for each query.
+Your tables need to have a primary key.
