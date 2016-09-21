@@ -17,8 +17,8 @@ Name | Type | Required | Description
 ---- | ---- | :------: | -----------
 Username | String | ✔ | Username for your database.
 Password| Password | ✔ | Password for your database.
-Host | String | ✔ | Host of your database.
-Port | Numeric | ✔ | Port of your database.
+Host | String | ✔ | Host of your database (e.g. localhost, 0.tcp.ngrok.io, etc).
+Port | Numeric | ✔ | Port of your database (e.g. 3306, 5432, etc).
 Database Type| String | ✔ | Type of database (supported: postgresql, mysql and sqlserver)
 Database Name| String | ✔ | Name of your database.
 Database schema | String | ✔ | Database schema.
