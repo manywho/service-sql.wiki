@@ -8,7 +8,7 @@ When installing the Service, you should use the following settings:
 
 > This service doesn't have a production url yet, but you can check how it works using the staging url:
 
-`https://services-staging.manywho.com/api/sql/1`
+`https://services-staging.manywho.com/api/sql/2`
 
 
 **Configuration Values**
@@ -16,10 +16,11 @@ When installing the Service, you should use the following settings:
 Name | Type | Required | Description
 ---- | ---- | :------: | -----------
 Username | String | ✔ | Username for your database.
-Password| Password | ✔ | Password for your database.
 Host | String | ✔ | Host of your database (e.g. localhost, 0.tcp.ngrok.io, etc).
 Port | Numeric | ✔ | Port of your database (e.g. 3306, 5432, etc).
 Database Type| String | ✔ | Type of database (supported: postgresql, mysql and sqlserver)
 Database Name| String | ✔ | Name of your database.
 Database schema | String | ✔ | Database schema.
-Use SSL | Boolean | ✔ | Select true when your connections is using SSL, false in other case.
+Password | Password | ✔ | Password for your database.
+No SSL | Boolean | ✘ | Select true when your connection is not using SSL (default value is SSL connection).
+Server Public Certificate | String | ✘ | Certificate for server verification.
