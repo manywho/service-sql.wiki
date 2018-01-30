@@ -6,8 +6,6 @@ When installing the Service, you should use the following settings:
 
 **Connection Uri**
 
-> This service doesn't have a production url yet, but you can check how it works using the staging url:
-
 `https://services.manywho.com/api/sql/2`
 
 
