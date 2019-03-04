@@ -20,5 +20,5 @@ Database Type| String | ✔ | Type of database (supported: postgresql, mysql and
 Database Name| String | ✔ | Name of your database.
 Database schema | String | ✔ | Database schema.
 Password | Password | ✔ | Password for your database.
-No SSL | Boolean | ✘ | Select true when your connection is not using SSL (default value is SSL connection).
+No SSL | Boolean | ✔ | Select true when your connection is not using SSL (default value is SSL connection).
 Server Public Certificate | String | ✘ | Certificate for server verification.
